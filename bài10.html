@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trang giới thiệu cá nhân</title>
+</head>
+<body>
+    <?php
+    // Khai báo thông tin cá nhân
+    $hoTen = "Nguyễn Văn A";
+    $namSinh = 2003;
+    $soThich = ["Đọc sách", "Lập trình", "Bóng đá"];
+    ?>
+
+    <h1>Trang giới thiệu cá nhân</h1>
+    <p>Họ tên: <?php echo $hoTen; ?></p>
+    <p>Năm sinh: <?php echo $namSinh; ?></p>
+
+    <p>Sở thích:</p>
+    <ul>
+        <?php foreach ($soThich as $item): ?>
+            <li><?php echo $item; ?></li>
+        <?php endforeach; ?>
+    </ul>
+
+    <!-- Đây là ví dụ comment trong file -->
+</body>
+</html>
